@@ -1,0 +1,5 @@
+{
+  "name": "AI English Speaking Teacher",
+  "description": "An AI-powered English teacher (Ms. Anna) for Vietnamese learners, featuring structured lessons, conversation practice, and voice interaction.",
+  "requestFramePermissions": ["microphone"]
+}
